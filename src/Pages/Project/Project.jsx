@@ -1,6 +1,6 @@
 import React from 'react'
 import "./project.scss";
-import projecttitle from "../../assets/projecttitle.jpg";
+import projecttitle from "../../assets/abouttitle.jpg";
 import project from "../../assets/about.jpg";
 const Project = () => {
     return (
