@@ -1,0 +1,80 @@
+.project-parent {
+
+    .title-banner {
+        width: 100%;
+        height: 200px;
+        position: relative;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .title-overlay {
+            position: absolute;
+            background: rgba(22, 33, 54, 0.6);
+            z-index: 1;
+            inset: 0;
+        }
+
+        h1 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 46px;
+            font-weight: 700;
+            z-index: 2;
+            text-align: center;
+        }
+    }
+
+    .project-cont {
+        padding: 10px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .card1 {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .left,
+        .right {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+        }
+
+        img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: black;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        p {
+            color: #6B6B6B;
+            font-size: 18px;
+            line-height: 26px;
+            font-weight: 300;
+            text-align: justify;
+
+        }
+    }
+
+}
