@@ -4,6 +4,7 @@ import "./Header.scss";
 import logo from "../../assets/logo-2.webp";
 
 import { FaBars, FaTimes } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -28,9 +29,9 @@ const Header = () => {
       <div className="header-cont cont">
 
         {/* Logo */}
-        <div className="logo">
-          <img src={logo} alt="NVM Infratech Logo" />
-        </div>
+<Link to="/" className="logo">
+  <img src={logo} alt="NVM Infratech Logo" />
+</Link>
 
         {/* Desktop Navigation */}
         <nav className="navbar">

@@ -5,6 +5,8 @@ import Header from "./comp/Header/Header";
 import About from "./Pages/About/About";
 import Home from "./Pages/Home/Home";
 import Project from "./Pages/Project/Project";
+import Aferfooter from "./comp/Afterfooter/Aferfooter";
+import Career from "./Pages/Career/Career";
 
 function App() {
   return (
@@ -15,10 +17,13 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About/> } />
           <Route path="/project" element={<Project/> } />
+          <Route path="/career" element={<Career/> } />
+
           
         
         </Routes>
         <Footer />
+        <Aferfooter/>
       </BrowserRouter>
     </>
   );

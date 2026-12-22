@@ -11,11 +11,19 @@
             a{
                 color: #da994e;
                 text-decoration: none;
+                            &:hover{
+                color:rgba(255, 0, 0, 0.705);
+                transition:var(--trans);
+                
+
+            }
             }
         }
         a{
             color: #6B6B6B;
             font-size: 14px;
+            cursor:pointer;
+
 
         }
     }

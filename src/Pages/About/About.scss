@@ -1,23 +1,25 @@
-.about-parent{
+.about-parent {
 
-    .title-banner{
+    .title-banner {
         width: 100%;
         height: 200px;
         position: relative;
 
-        img{
+        img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             object-position: center;
         }
-        .title-overlay{
+
+        .title-overlay {
             position: absolute;
-            background: rgba(20,35,66,0.60);
+            background: rgba(20, 35, 66, 0.60);
             z-index: 1;
             inset: 0;
         }
-        h1{
+
+        h1 {
             position: absolute;
             top: 50%;
             left: 50%;
@@ -29,43 +31,103 @@
             text-align: center;
         }
     }
-    .about-cont{
+
+    .about-cont {
         padding: 10px 20px;
         display: flex;
         flex-direction: column;
         gap: 20px;
-        .card1,.card2{
+
+        .card1,
+        .card2 {
             width: 100%;
             display: flex;
             align-items: center;
             gap: 20px;
         }
-        .card2{
+
+        .card2 {
             background-color: #F8F8F8;
-            
+
         }
+
         .left,
-        .right{
+        .right {
             width: 50%;
             display: flex;
             flex-direction: column;
             gap: 20px;
-            
-        }
-        img{
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-        p{
-            color:#6B6B6B ;
-            font-size: 18px;
-            line-height: 26px;
-            font-weight: 300;
-            text-align: justify;
+
+            img {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            p {
+                color: #6B6B6B;
+                font-size: 18px;
+                line-height: 26px;
+                font-weight: 300;
+                text-align: justify;
+
+            }
 
         }
+
+        .vision-section {
+            width: 100%;
+            height: 250px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: 12px;
+            overflow: hidden;
+
+            .vision-bg {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            .vision-overlay {
+                position: absolute;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.75);
+                z-index: 1;
+            }
+
+            .vision-content {
+                position: relative;
+                z-index: 2;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+
+                h2 {
+                    color: white;
+                    font-size: 30px;
+                    font-weight: 700;
+
+                }
+
+                p {
+                    color: white;
+                    font-size: 17px;
+                    line-height: 1.6;
+                    font-weight: 400;
+                }
+            }
+        }
+
+
     }
 
 }

@@ -63,7 +63,7 @@ const Footer = () => {
             <h4>Pune</h4>
 
             <a
-              href="google.com/maps/place/Nyati+Empress/@18.5639572,73.9158014,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c1df6f9ed4d7:0x2d74719d6307d899!8m2!3d18.5639521!4d73.9183763!16s%2Fg%2F11j005yddp?entry=tts"
+              href="https://maps.app.goo.gl/u9JVcEe8Ydu7FoLs7"
               target="_blank"
               rel="noopener noreferrer"
               className="map-link"

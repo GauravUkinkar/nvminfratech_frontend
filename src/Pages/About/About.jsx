@@ -2,6 +2,7 @@ import React from "react";
 import "./About.scss";
 import abouttitle from "../../assets/abouttitle.jpg";
 import about from "../../assets/about.jpg";
+import about2 from "../../assets/about2.jpg"
 
 const About = () => {
   return (
@@ -56,9 +57,22 @@ const About = () => {
               <img src={about} alt="about" />
             </div>
           </div>
+          <section className="vision-section">
+            <img src={about2} alt="Our Vision" className="vision-bg" />
+
+            <div className="vision-overlay"></div>
+
+            <div className="vision-content">
+              <h2>Our Vision</h2>
+              <p>
+                To build sustainable world-class cities that improve people’s
+                quality of life and standard of living.
+              </p>
+            </div>
+          </section>
         </div>
       </div>
-      
+
     </>
   );
 };

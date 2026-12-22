@@ -1,0 +1,270 @@
+
+.career-parent {
+    width: 100%;
+    background-color: #fff;
+
+    // Title Banner
+    .title-banner {
+        width: 100%;
+        height: 200px;
+        position: relative;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .title-overlay {
+            position: absolute;
+            background: rgba(20, 35, 66, 0.60);
+            z-index: 1;
+            inset: 0;
+        }
+
+        h1 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 46px;
+            font-weight: 700;
+            z-index: 2;
+            text-align: center;
+        }
+    }
+
+    // Open Positions
+    .career-cont {
+        padding-top: 40px;
+        padding-bottom: 35px;
+
+        h2 {
+            text-align: center;
+            color: #142342;
+            font-size: 30px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .career-table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            border-radius: 10px;
+        }
+
+        .career-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+
+            thead {
+                background-color: #142342;
+                color: white;
+
+                th {
+                    padding: 15px;
+                    font-size: 16px;
+                    font-weight: 700;
+                }
+
+                th:first-child {
+                    border-radius: 10px 0 0 0;
+                }
+
+                th:last-child {
+                    border-radius: 0 10px 0 0;
+                }
+            }
+
+            tbody {
+                tr:nth-child(odd) {
+                    background-color: #f5f5f5;
+                }
+
+                td {
+                    padding: 12px 15px;
+                    font-size: 15px;
+                    color: #6b6b6b;
+                    font-weight: 300;
+                    border-bottom: 1px solid #ddd;
+                }
+            }
+
+            .download-btn {
+                display: inline-block;
+                background-color: #142342;
+                color: white;
+                padding: 9px 18px;
+                border-radius: 5px;
+                text-decoration: none;
+                font-size: 14px;
+                transition: 0.3s ease;
+
+                &:hover {
+                    background-color: #bc060c;
+                }
+            }
+        }
+    }
+
+    // Collaborate Section
+    .collaborate-section {
+        width: 100%;
+        background-color: #f0f0f0;
+        padding: 25px 0 35px;
+
+        .collaborate-cont {
+            text-align: center;
+
+            h2 {
+                color: #142342;
+                font-size: 30px;
+                font-weight: 700;
+                margin-bottom: 18px;
+            }
+
+            .collaborate-info {
+                color: #222;
+                font-size: 16px;
+                margin-bottom: 25px;
+
+                a {
+                    color: #c49a61;
+                    text-decoration: none;
+
+                    &:hover {
+                        color: #bc060c;
+                    }
+                }
+            }
+
+            .collaborate-form {
+                width: 100%;
+                max-width: 570px;
+                box-sizing: border-box;
+                margin: 0 auto;
+                padding: 10px;
+                background-color: #fff;
+                border-radius: 12px;
+                box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+                text-align: left;
+
+                .form-group {
+                    width: 100%;
+                    min-width: 0;
+                    margin-bottom: 12px;
+
+                    label {
+                        display: block;
+                        color: #526174;
+                        font-size: 17px;
+                        font-weight: 400;
+                        margin-bottom: 5px;
+
+                        span {
+                            color: #bc060c;
+                        }
+                    }
+
+                    input,
+                    textarea {
+                        display: block;
+                        width: 100%;
+                        max-width: 100%;
+                        min-width: 0;
+                        box-sizing: border-box;
+                        border: 1px solid #d2d2d2;
+                        border-radius: 5px;
+                        padding: 10px;
+                        font-size: 15px;
+                        font-family: inherit;
+                        outline: none;
+                        background-color: #fff;
+
+                        &:focus {
+                            border-color: #142342;
+                        }
+                    }
+
+                    input {
+                        height: 43px;
+                    }
+
+                    textarea {
+                        resize: vertical;
+                        min-height: 80px;
+                    }
+                }
+
+                .send-btn {
+                    padding: 12px 30px;
+                    background-color: #bc252d;
+                    color: #fff;
+                    border: none;
+                    border-radius: 5px;
+                    font-size: 16px;
+                    font-weight: 600;
+                    cursor: pointer;
+                    transition: 0.3s ease;
+
+                    &:hover {
+                        background-color: #142342;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media (max-width: 768px) {
+    .career-parent {
+
+        .title-banner {
+            h1 {
+                font-size: 36px;
+            }
+        }
+
+        .career-cont {
+            padding-top: 30px;
+
+            h2 {
+                font-size: 23px;
+            }
+
+            .career-table {
+                min-width: 600px;
+            }
+        }
+
+        .collaborate-section {
+            padding: 25px 0 35px;
+
+            .collaborate-cont {
+                h2 {
+                    font-size: 25px;
+                }
+
+                .collaborate-info {
+                    font-size: 14px;
+                    line-height: 1.6;
+                }
+
+                .collaborate-form {
+                    max-width: 100%;
+                    padding: 15px;
+
+                    .form-group {
+                        label {
+                            font-size: 15px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
