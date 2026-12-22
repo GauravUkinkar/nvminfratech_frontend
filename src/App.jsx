@@ -1,10 +1,10 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import "./App.scss";
-import Aferfooter from "./comp/Afterfooter/Aferfooter";
 import Footer from "./comp/Footer/Footer";
 import Header from "./comp/Header/Header";
 import About from "./Pages/About/About";
 import Home from "./Pages/Home/Home";
+import Project from "./Pages/Project/Project";
 
 function App() {
   return (
@@ -14,6 +14,9 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About/> } />
+          <Route path="/project" element={<Project/> } />
+          
+        
         </Routes>
         <Footer />
       </BrowserRouter>
