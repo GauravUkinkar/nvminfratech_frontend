@@ -1,0 +1,248 @@
+
+.header {
+  width: 100%;
+  position: relative;
+  z-index: 100;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: var(--white);
+
+  .header-cont {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 14px 20px;
+
+    .logo {
+      height: 60px;
+
+      img {
+        height: 100%;
+      }
+    }
+
+    .navbar {
+      ul {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        list-style: none;
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--black);
+        font-size: 18px;
+        font-weight: 500;
+
+        &:hover {
+          color: #da994e;
+          transition: var(--trans);
+        }
+
+        &.active {
+          color: #bc060c;
+        }
+      }
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+  }
+
+  .mobile-menu,
+  .mobile-overlay {
+    display: none;
+  }
+}
+
+
+@media (max-width: 1440px) {
+  .header {
+    .header-cont {
+      padding: 14px 100px;
+    }
+  }
+}
+
+
+@media (max-width: 1200px) {
+  .header {
+    .header-cont {
+      padding: 14px 60px;
+
+      .navbar ul {
+        gap: 22px;
+      }
+
+      .navbar a {
+        font-size: 16px;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 992px) {
+  .header {
+    .header-cont {
+      padding: 14px 35px;
+
+      .logo {
+        height: 55px;
+      }
+
+      .navbar ul {
+        gap: 16px;
+      }
+
+      .navbar a {
+        font-size: 15px;
+      }
+    }
+  }
+}
+@media (max-width: 760px) {
+  .header {
+    .header-cont {
+      padding: 14px 35px;
+
+      .logo {
+        height: 35px;
+      }
+
+      .navbar ul {
+        gap: 16px;
+      }
+
+      .navbar a {
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 600px) {
+  .header {
+    .header-cont {
+      height: 70px;
+      padding: 10px 20px;
+      justify-content: space-between;
+
+      .logo {
+        height: 48px;
+      }
+
+
+      .navbar {
+        display: none;
+      }
+
+
+      .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        outline: none;
+        background: #bc060c;
+        color: #ffffff;
+        font-size: 23px;
+        width: 45px;
+        height: 40px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    }
+
+    .mobile-overlay {
+      display: block;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      visibility: hidden;
+      transition: var(--trans);
+      z-index: 999;
+
+      &.show {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+
+    .mobile-menu {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 75%;
+      max-width: 350px;
+      height: 100vh;
+      background: #29436c;
+      padding: 65px 15px 30px;
+      z-index: 1000;
+      transform: translateX(-100%);
+      transition: transform 0.35s ease;
+
+
+      &.open {
+        transform: translateX(0);
+      }
+
+      .close-menu {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        border: 2px solid rgba(0, 0, 0, 0.35);
+        border-radius: 3px;
+        color: #ffffff;
+        font-size: 20px;
+        cursor: pointer;
+      }
+
+      nav {
+        ul {
+          list-style: none;
+
+          li {
+            margin-bottom: 20px;
+
+            a {
+              display: block;
+              text-decoration: none;
+              color: #ffffff;
+              font-size: 28px;
+              font-weight: 600;
+              transition:var(--trans);
+
+              &:hover,
+              &.active {
+                color: #bc060c;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 380px) {
+  .header {
+    .mobile-menu {
+      width: 85%;
+
+      nav ul li a {
+        font-size: 24px;
+      }
+    }
+  }
+}

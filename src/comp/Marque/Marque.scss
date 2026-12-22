@@ -1,0 +1,55 @@
+.marque-parent {
+  width: 100%;
+  background-color: #142342;
+  overflow: hidden;
+
+  .marque-cont {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 8px 0;
+
+    .marque-track {
+      display: flex;
+      width: max-content;
+      animation: marqueScroll 18s linear infinite;
+
+      .marque-text {
+        flex-shrink: 0;
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 500;
+        padding-right: 100vw;
+        cursor: pointer;
+      }
+    }
+
+    &:hover {
+      .marque-track {
+        animation-play-state: paused;
+      }
+    }
+  }
+}
+
+@keyframes marqueScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 600px) {
+  .marque-parent {
+    .marque-cont {
+      padding: 7px 0;
+
+      .marque-text {
+        font-size: 14px;
+      }
+    }
+  }
+}

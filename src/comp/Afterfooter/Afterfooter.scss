@@ -1,0 +1,22 @@
+.afterfooter-parent{
+    background-color: var(--accent2);
+    height: 56px;
+    .afterfooter-cont{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        p{
+            color:#6B6B6B ;
+            font-size: 14px;
+            a{
+                color: #da994e;
+                text-decoration: none;
+            }
+        }
+        a{
+            color: #6B6B6B;
+            font-size: 14px;
+
+        }
+    }
+}
