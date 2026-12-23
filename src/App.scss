@@ -1,6 +1,6 @@
 :root {
   --accent: #142342;
-  --accent2:#080F1B;
+  --accent2: #080F1B;
   --black: #0a0c00;
   --white: #ffffff;
   --trans: all 0.33s ease-in-out;
@@ -77,13 +77,14 @@ body {
     transform: translateY(-10px);
   }
 }
+
 .back-btn {
   flex-shrink: 0;
 
   border: none;
 
   background: var(--accent);
-
+text-decoration: none;
   color: white;
 
   padding: 10px 22px;
