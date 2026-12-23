@@ -85,18 +85,23 @@
 
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 900px) {
     .project-cont {
+             width: 100%;
      
 
         .card1 {
-             
+             width: 100%;
             border: 1px solid #E0E0E0;
             flex-direction: column;
             align-items: center;
 
             .left {
                 width: 100%;
+                img{
+                    width: 100%;
+                   
+                }
 
 
             }

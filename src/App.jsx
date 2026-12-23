@@ -8,6 +8,7 @@ import Home from "./Pages/Home/Home";
 import Project from "./Pages/Project/Project";
 import Career from "./Pages/Career/Career";
 import Contact from "./Pages/Contact/Contact";
+import News from "./Pages/News/News";
 
 function App() {
   return (
@@ -20,6 +21,8 @@ function App() {
           <Route path="/project" element={<Project/> } />
           <Route path="/career" element={<Career/> } />
           <Route path="/contact" element={<Contact/> } />
+          <Route path="/news" element={<News/> } />
+
 
 
 
