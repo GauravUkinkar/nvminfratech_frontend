@@ -137,17 +137,23 @@
 
                 display: flex;
                 flex-direction: column;
+                gap: 20px;
+                padding:20px 10px;
+                align-items: center;
 
                 .form-group {
                     width: 100%;
-                    margin-bottom: 12px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 8px;
+
 
                     label {
-                        display: block;
+
                         color: #526174;
                         font-size: 17px;
                         font-weight: 400;
-                        margin-bottom: 5px;
+              
 
                         span {
                             color: #bc060c;
@@ -156,7 +162,6 @@
 
                     input,
                     textarea {
-                        display: block;
                         width: 100%;
                         box-sizing: border-box;
                         border: 1px solid #d2d2d2;
@@ -183,7 +188,6 @@
                 }
 
                 .send-btn {
-                    margin:auto;
                     padding: 12px 30px;
                     background-color: #bc252d;
                     color: #fff;
@@ -193,6 +197,7 @@
                     font-weight: 600;
                     cursor: pointer;
                     transition: 0.3s ease;
+                    width:fit-content;
 
                     &:hover {
                         background-color: #142342;

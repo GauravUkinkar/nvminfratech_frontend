@@ -1,29 +1,35 @@
 import React from "react";
 import "./About.scss";
 import abouttitle from "../../assets/abouttitle.jpg";
-import about from "../../assets/about.jpg";
-import about2 from "../../assets/about2.jpg"
+import about from "../../assets/SliderH2.jpg";
+import about1 from "../../assets/SliderH1.jpeg";
+
+import about2 from "../../assets/about2.jpg";
 
 const About = () => {
   return (
-    <>
-      <div class="about-parent parent">
-        <div class="title-banner">
-          <img src={abouttitle} alt="title" />
-          <div class="title-overlay"></div>
-          <h1>About</h1>
-        </div>
-        <div class="about-cont cont">
-          <div class="card1">
-            <div class="left">
-              <img src={about} alt="about" />
+    <div className="about-parent parent">
+      <div className="title-banner">
+        <img src={abouttitle} alt="title" />
+        <div className="title-overlay"></div>
+        <h1>About</h1>
+      </div>
+
+      <div className="about-cont">
+        {/* Card 1 */}
+        <div className="card1">
+          <div className="card-inner">
+            <div className="image-side">
+              <img src={about} alt="NVM Smart Cities" />
             </div>
-            <div class="right">
+
+            <div className="text-side">
               <p>
                 NVM Infratech Pvt. Ltd. is a pioneer in developing sustainable,
                 secure, and smart cities to transform the lives of the people
                 residing in developing cities and rural towns across India.
               </p>
+
               <p>
                 Through our novel concept of NVM Smart Cities, we commit
                 ourselves to planned and scalable city development with regular
@@ -36,8 +42,12 @@ const About = () => {
               </p>
             </div>
           </div>
-          <div class="card2">
-            <div class="left">
+        </div>
+
+        {/* Card 2 */}
+        <div className="card2">
+          <div className="card-inner">
+            <div className="text-side">
               <p>
                 These Smart Cities provide an excellent platform to engage in
                 commercial activities based on local and national economy and
@@ -45,6 +55,7 @@ const About = () => {
                 entrepreneurship, thereby acting as an engine of growth for that
                 area.
               </p>
+
               <p>
                 We employ the best-in-industry professionals with years of
                 experience in management, technology and effectively
@@ -53,12 +64,21 @@ const About = () => {
                 and acquiring capabilities for strategic implementations.
               </p>
             </div>
-            <div class="right">
-              <img src={about} alt="about" />
+
+            <div className="image-side">
+              <img src={about1} alt="Smart City Development" />
             </div>
           </div>
+        </div>
+
+        {/* Vision Section */}
+        <div className="vision-wrapper">
           <section className="vision-section">
-            <img src={about2} alt="Our Vision" className="vision-bg" />
+            <img
+              src={about2}
+              alt="Our Vision"
+              className="vision-bg"
+            />
 
             <div className="vision-overlay"></div>
 
@@ -72,8 +92,7 @@ const About = () => {
           </section>
         </div>
       </div>
-
-    </>
+    </div>
   );
 };
 
