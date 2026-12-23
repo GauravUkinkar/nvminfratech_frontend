@@ -24,7 +24,7 @@ const Project = () => {
                                 Built across more than 50 acres of land, Shri. Swami Samarth Smart City – Nilanga is the first planned Smart City of rural India. It is being developed in the city of Nilanga in Latur district of Maharashtra. The city is planned in a high growth corridor having direct access to National Highway NH 752K and is approximately 5 kms from the Nilanga Bus station. The city boasts of a world-class infrastructure and amenities and is an ideal destination for residential as well as commercial/industrial investments.
                             </p>
 
-                            <div className="back-btn">Visite Site</div>
+                            <div className="back-btn">Visit Site</div>
 
                         </div>
                     </div>
