@@ -219,32 +219,90 @@
     }
 }
 
+@media (max-width: 1024px) {
+    .career-parent {
+        .career-cont {
+            padding: 35px 15px;
 
+            h2 {
+                font-size: 27px;
+            }
+
+            .career-table {
+                thead th {
+                    padding: 13px;
+                    font-size: 15px;
+                }
+
+                tbody td {
+                    padding: 11px 13px;
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .collaborate-section {
+            .collaborate-cont {
+                .collaborate-form {
+                    width: 70%;
+                }
+            }
+        }
+    }
+}
+
+/* Tablets */
 @media (max-width: 768px) {
     .career-parent {
-
         .title-banner {
+            height: 160px;
+
             h1 {
                 font-size: 36px;
             }
         }
 
         .career-cont {
-            padding-top: 30px;
+            padding: 30px 15px;
 
             h2 {
                 font-size: 23px;
+                padding-bottom: 15px;
+            }
+
+            .career-table-wrapper {
+                width: 100%;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
             }
 
             .career-table {
                 min-width: 600px;
+
+                thead th {
+                    padding: 12px;
+                    font-size: 14px;
+                }
+
+                tbody td {
+                    padding: 10px 12px;
+                    font-size: 14px;
+                }
+
+                .download-btn {
+                    padding: 8px 14px;
+                    font-size: 13px;
+                    white-space: nowrap;
+                }
             }
         }
 
         .collaborate-section {
-            padding: 20px 10px;
+            padding: 25px 15px;
 
             .collaborate-cont {
+                width: 100%;
+
                 h2 {
                     font-size: 25px;
                 }
@@ -252,16 +310,120 @@
                 .collaborate-info {
                     font-size: 14px;
                     line-height: 1.6;
+                    padding: 0 5px 15px;
+                    overflow-wrap: anywhere;
                 }
 
                 .collaborate-form {
-                    max-width: 100%;
+                    width: 100%;
+                    max-width: 570px;
                     padding: 15px;
 
                     .form-group {
+                        padding: 8px 0;
+
                         label {
                             font-size: 15px;
                         }
+
+                        input {
+                            height: 42px;
+                        }
+
+                        textarea {
+                            height: 90px;
+                        }
+                    }
+
+                    .send-btn {
+                        padding: 11px 25px;
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .career-parent {
+        .title-banner {
+            height: 140px;
+
+            h1 {
+                font-size: 30px;
+            }
+        }
+
+        .career-cont {
+            padding: 25px 10px;
+
+            h2 {
+                font-size: 20px;
+                line-height: 1.4;
+            }
+
+            .career-table {
+                min-width: 550px;
+
+                thead th {
+                    padding: 10px;
+                    font-size: 13px;
+                }
+
+                tbody td {
+                    padding: 10px;
+                    font-size: 13px;
+                }
+
+                .download-btn {
+                    padding: 7px 11px;
+                    font-size: 12px;
+                }
+            }
+        }
+
+        .collaborate-section {
+            padding: 20px 12px;
+
+            .collaborate-cont {
+                h2 {
+                    font-size: 22px;
+                    padding: 8px 0;
+                }
+
+                .collaborate-info {
+                    font-size: 13px;
+                    line-height: 1.6;
+                }
+
+                .collaborate-form {
+                    width: 100%;
+                    padding: 12px;
+                    border-radius: 8px;
+
+                    .form-group {
+                        padding: 7px 0;
+
+                        label {
+                            font-size: 14px;
+                        }
+
+                        input {
+                            height: 40px;
+                            font-size: 14px;
+                        }
+
+                        textarea {
+                            height: 85px;
+                            font-size: 14px;
+                        }
+                    }
+
+                    .send-btn {
+                        width: 100%;
+                        padding: 11px;
+                        font-size: 14px;
                     }
                 }
             }
